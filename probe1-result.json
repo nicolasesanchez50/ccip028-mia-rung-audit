@@ -1,0 +1,232 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "label": "deploy #0",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #1",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #2",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #3",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #4",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #5",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #6",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #7",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #8",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #9",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #10",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #11",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #12",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #13",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #14",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 250",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 750",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 1000",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 1500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 2000",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 2500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 3000",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 3500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 3750",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "A deposits 1M@250",
+      "actual": "(ok (tuple (amount u1000000000000) (epoch u0) (mia-paid u0) (shares u1000000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "signal SP7DGES13508FHRWS1FB0J3SZA326FP6QRMB6JDE",
+      "actual": "(ok u1)",
+      "pass": true
+    },
+    {
+      "label": "signal SP3YYGCGX1B62CYAH4QX7PQE63YXG7RDTXD8BQHJQ",
+      "actual": "(ok u2)",
+      "pass": true
+    },
+    {
+      "label": "signal SPN4Y5QPGQA8882ZXW90ADC2DHYXMSTN8VAR8C3X",
+      "actual": "(ok u3)",
+      "pass": true
+    },
+    {
+      "label": "FUNDER sends budget",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "crossBook A",
+      "actual": "(ok (tuple (acquired u999497846206) (spent u1990427747)))",
+      "pass": true
+    },
+    {
+      "label": "B deposits 100k@250 after partial fill",
+      "actual": "(ok (tuple (amount u100000000000) (epoch u0) (mia-paid u0) (shares u199142177545) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "A claims",
+      "actual": "(ok (tuple (mia u0) (stx u1990427747)))",
+      "pass": true
+    },
+    {
+      "label": "B got no STX from pre-join fill",
+      "actual": "1171112",
+      "pass": true
+    },
+    {
+      "label": "B withdraws all",
+      "actual": "(ok (tuple (mia u99999999999) (stx u0)))",
+      "pass": true
+    },
+    {
+      "label": "B recovered ~100k MIA",
+      "actual": "99999999999",
+      "pass": false
+    },
+    {
+      "label": "B position zero after withdraw",
+      "actual": "(tuple (mia u0) (shares u0) (stx u0))",
+      "pass": true
+    },
+    {
+      "label": "A withdraws all",
+      "actual": "(ok (tuple (mia u502153795) (stx u0)))",
+      "pass": true
+    },
+    {
+      "label": "A deposits 1M@500",
+      "actual": "(ok (tuple (amount u1000000000000) (epoch u0) (mia-paid u0) (shares u1000000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "FUNDER sends budget500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "crossBook 500 (rescale probe)",
+      "actual": "(ok (tuple (acquired u999500005024) (spent u1939395327)))",
+      "pass": true
+    },
+    {
+      "label": "sync 500 triggers rescale?",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "A claims 500",
+      "actual": "(ok (tuple (mia u0) (stx u1939395327)))",
+      "pass": true
+    },
+    {
+      "label": "A withdraws 500",
+      "actual": "(ok (tuple (mia u499994976) (stx u0)))",
+      "pass": true
+    },
+    {
+      "label": "500 rung drained",
+      "actual": "0",
+      "pass": true
+    }
+  ],
+  "url": "https://stxer.xyz/simulations/mainnet/ec9fc94c59867cd246658782161746f9",
+  "parentHeight": 9693798
+}

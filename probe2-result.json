@@ -1,0 +1,267 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "label": "deploy #0",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #1",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #2",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #3",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #4",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #5",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #6",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #7",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #8",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #9",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #10",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #11",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #12",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #13",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "deploy #14",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 250",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 750",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 1000",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 1500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 2000",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 2500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 3000",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 3500",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "init 3750",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "A deposits 600k@750",
+      "actual": "(ok (tuple (amount u600000000000) (epoch u0) (mia-paid u0) (shares u600000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "B deposits 400k@750",
+      "actual": "(ok (tuple (amount u400000000000) (epoch u0) (mia-paid u0) (shares u400000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "signal SP7DGES13508FHRWS1FB0J3SZA326FP6QRMB6JDE",
+      "actual": "(ok u1)",
+      "pass": true
+    },
+    {
+      "label": "signal SP3YYGCGX1B62CYAH4QX7PQE63YXG7RDTXD8BQHJQ",
+      "actual": "(ok u2)",
+      "pass": true
+    },
+    {
+      "label": "signal SPN4Y5QPGQA8882ZXW90ADC2DHYXMSTN8VAR8C3X",
+      "actual": "(ok u3)",
+      "pass": true
+    },
+    {
+      "label": "FUNDER pays full ask750 + margin",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "crossBook full sellout 750",
+      "actual": "(ok (tuple (acquired u1000000000000) (spent u1889303250)))",
+      "pass": true
+    },
+    {
+      "label": "anyone syncs 750",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "C deposits 100k@750 into new epoch",
+      "actual": "(ok (tuple (amount u100000000000) (epoch u1) (mia-paid u0) (shares u100000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "C STX unchanged by join",
+      "actual": "786447770080",
+      "pass": true
+    },
+    {
+      "label": "A claims old reserve",
+      "actual": "(ok (tuple (mia u0) (stx u1133581950)))",
+      "pass": true
+    },
+    {
+      "label": "C still got no STX",
+      "actual": "786447770080",
+      "pass": true
+    },
+    {
+      "label": "B claims old reserve",
+      "actual": "(ok (tuple (mia u0) (stx u755721300)))",
+      "pass": true
+    },
+    {
+      "label": "C withdraws new-epoch all",
+      "actual": "(ok (tuple (mia u100000000000) (stx u0)))",
+      "pass": true
+    },
+    {
+      "label": "C claims via dispatch incl untouched rung 1000 -> expect err u7006",
+      "actual": "(err u7006)",
+      "pass": true
+    },
+    {
+      "label": "A deposits 500k@1000",
+      "actual": "(ok (tuple (amount u500000000000) (epoch u0) (mia-paid u0) (shares u500000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "B deposits 500k@1000",
+      "actual": "(ok (tuple (amount u500000000000) (epoch u0) (mia-paid u0) (shares u500000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "FUNDER stage1",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "cross stage1",
+      "actual": "(ok (tuple (acquired u997324006482) (spent u1833321879)))",
+      "pass": true
+    },
+    {
+      "label": "sync stage1",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "FUNDER stage2",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "cross stage2",
+      "actual": "(ok (tuple (acquired u2675993518) (spent u4919121)))",
+      "pass": true
+    },
+    {
+      "label": "sync stage2",
+      "actual": "(ok true)",
+      "pass": true
+    },
+    {
+      "label": "A claims 1000",
+      "actual": "(ok (tuple (mia u0) (stx u919120500)))",
+      "pass": true
+    },
+    {
+      "label": "B claims 1000",
+      "actual": "(ok (tuple (mia u0) (stx u919120500)))",
+      "pass": true
+    },
+    {
+      "label": "A deposits 100k@1500",
+      "actual": "(ok (tuple (amount u100000000000) (epoch u0) (mia-paid u0) (shares u100000000000) (stx-paid u0)))",
+      "pass": true
+    },
+    {
+      "label": "dispatch push 1500",
+      "actual": "(ok u0)",
+      "pass": true
+    }
+  ],
+  "url": "https://stxer.xyz/simulations/mainnet/3a02c151010e507c4c68e080b84dfef8",
+  "parentHeight": 9693808
+}
